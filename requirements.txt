@@ -1,0 +1,4 @@
+# Mac (client.py)
+sounddevice
+# VM (server.py / server_live.py / common.py)
+google-genai
